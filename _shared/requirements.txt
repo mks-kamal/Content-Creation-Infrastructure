@@ -1,0 +1,27 @@
+# مكتبات بايثون لكل أدوات المستودع
+# التثبيت: pip install -r _shared/requirements.txt
+
+# تحويل الكلام لنص (MIT)
+faster-whisper>=1.0.0
+
+# تحويل النص لصوت أوفلاين (GPL-3.0)
+piper-tts
+
+# إزالة الخلفية (MIT)
+rembg[cli]
+
+# معالجة الصور (HPND)
+pillow
+
+# مونتاج برمجي (MIT) — نسخة 2 وما بعدها
+moviepy>=2.0.0
+
+# ظبط النص العربي في الصور (MIT / LGPL-2.1)
+arabic-reshaper
+python-bidi
+
+# طلبات الشبكة لتحميل الموديلات (Apache-2.0)
+requests
+
+# اختياري: فصل الصوت عن الموسيقى (MIT) — تقيل، ثبّته لو محتاجه
+# demucs
